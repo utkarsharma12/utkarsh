@@ -1,98 +1,234 @@
-# Utkarsh Sharma
+# Hi there 👋, I'm Utkarsh Sharma
 
-**Aspiring Game Developer & Artificial Intelligence Engineer**
+<h3 align="center">🚀 AI Enthusiast | Aspiring AI Engineer | Future Game Developer</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Engineer+in+Progress;Full-Stack+Developer;Agentic+AI+%26+LangChain+Explorer;Future+Game+Developer;Always+Building+and+Learning+🚀" alt="Typing SVG" />
+</p>
+
+---
+
+## 🚀 About Me
+
+I'm a Computer Science student specializing in **Artificial Intelligence**, passionate about building intelligent applications, modern web experiences, and future game development projects.
+
+* 🎓 B.Tech CSE (Artificial Intelligence)
+* 🤖 Exploring **Agentic AI**, **LangChain**, and **Generative AI**
+* 🌐 Building modern web applications using **React.js**
+* 🎮 Interested in **Unity**, **C#**, and Game Development
+* 📚 Continuously learning new technologies and software engineering practices
+* 🚀 Goal: Become an **AI Engineer and Game Developer**
 
 ---
 
 ## 🎓 Education
 
-**B.Tech — Computer Science & Engineering (A.I.)**
+**Bachelor of Technology (B.Tech)**
+**Computer Science & Engineering (Artificial Intelligence)**
 
-* Dr. APJ Abdul Kalam University
-* Expected graduation: **2027**
-
----
-
-## 🔭 About Me
-
-I'm a B.Tech CSE (A.I.) student with a passion for game development and artificial intelligence. I build beginner-to-intermediate projects that connect web technologies, backend systems, and interactive game mechanics. I enjoy learning new programming languages and 3D tools to combine AI with immersive experiences.
+🏫 Dr. APJ Abdul Kalam University
+📅 Expected Graduation: **2027**
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Languages**
+### 💻 Programming Languages
 
-* Python — Intermediate
-* C — Beginner
-* Java — Beginner
-* SQL — Working knowledge
-* HTML & CSS — Working knowledge
-* JavaScript — Used in web projects
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,cs,mysql" />
+</p>
 
-**Want to learn / currently learning**
-
-* C++ (for game engines / high-performance systems)
-* C# (for Unity and game scripting)
-* Advanced Python libraries for ML/AI (PyTorch / TensorFlow)
-
-**Tools & Technologies**
-
-* Blender — 3D modeling (learning)
-* MySQL — Database development
-* Git & GitHub — Version control
-* Web basics — HTML/CSS/JavaScript
+**Advanced:** Python, Java, JavaScript, SQL, HTML, CSS
+**Intermediate:** React.js
+**Currently Learning:** C#, .NET
 
 ---
 
-## 💼 Projects
+### 🌐 Frontend Development
 
-### Online Quiz Game (Web)
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
+</p>
 
-* **Tech:** HTML, CSS, JavaScript
-* **What I built:** A browser-based quiz application with timed questions, scoring, and basic UI design.
-* **What I learned:** DOM manipulation, event handling, client-side logic.
-
-### Employee Management System
-
-* **Tech:** Java, MySQL
-* **What I built:** A simple CRUD application for employee records with database integration.
-* **What I learned:** JDBC, SQL queries, basic backend logic and persistence.
-
-> *More projects coming: small game prototypes, AI demos (classification/agent), and 3D assets.*
+* React.js
+* Tailwind CSS
+* Responsive Web Design
+* Modern UI Development
 
 ---
 
-## 🎯 Career Goals
+### ⚙️ Backend & Frameworks
 
-* Short-term: Build solid game prototypes using Unity/Unreal and improve C++/C# skills.
-* Medium-term: Create AI agents and systems that can be used in games (NPC behavior, procedural content generation, pathfinding).
-* Long-term: Work as a Game Developer / AI Engineer building interactive, intelligent game systems.
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet" />
+</p>
 
----
-
-## 📚 Learning Roadmap (Suggested)
-
-1. **C++ fundamentals** — memory, OOP, STL
-2. **C# + Unity** — scripting, game objects, physics, UI
-3. **Game engine workflow** — asset pipeline, animation, optimization
-4. **AI for games** — pathfinding (A\*), behavior trees, finite state machines, reinforcement learning basics
-5. **3D modelling** — Blender: modeling, UV, texturing, rigging
-6. **Advanced AI** — PyTorch/TensorFlow, neural nets for content generation
+* .NET (Learning)
+* REST APIs
+* JDBC
+* Application Architecture Fundamentals
 
 ---
 
-## 📂 How to present this README
+### 🤖 Artificial Intelligence
 
-* Put this `README.md` at the root of your GitHub profile repository (named the same as your GitHub username) to create a profile README.
-* Add links to each project repository and include screenshots / demo GIFs.
-* Keep the Projects section updated — every completed prototype is a step forward.
+* LangChain
+* Agentic AI Concepts
+* Prompt Engineering
+* AI Application Development
+* Machine Learning Fundamentals
+* Generative AI
+* AI Workflow Design
 
 ---
 
-## 🔗 Links
+### 🗄️ Databases
 
-* GitHub: *https://github.com/utkarsharma12/utkarsh/edit/main/README.md*
-* LinkedIn: *https://www.linkedin.com/in/utkarsh-sharma-500b22278?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app *
-* Email:*utkarshsharma222555@gmail.com*
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
+* MySQL
+* SQL Database Design
+* Database Integration
+
+---
+
+### 🧰 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,blender" />
+</p>
+
+* Git & GitHub
+* VS Code
+* Postman
+* Blender
+
+---
+
+## 🚀 Featured Projects
+
+### 🎯 Online Quiz Game
+
+**Tech Stack:** HTML, CSS, JavaScript
+
+✨ Features
+
+* Timed Questions
+* Score Tracking
+* Interactive User Interface
+* Dynamic Question Handling
+
+**Key Learnings**
+
+* DOM Manipulation
+* Event Handling
+* Frontend Logic Development
+
+---
+
+### 👨‍💼 Employee Management System
+
+**Tech Stack:** Java, MySQL
+
+✨ Features
+
+* CRUD Operations
+* Database Connectivity
+* Employee Record Management
+* Structured Data Storage
+
+**Key Learnings**
+
+* JDBC
+* SQL Queries
+* Database Design
+* Backend Development
+
+---
+
+## 🔥 Currently Working On
+
+* 🌐 Interactive React Portfolio Website
+* 🤖 AI Video Understanding System
+* 🧠 Agentic AI Experiments
+* 🎮 Future Unity Game Development Projects
+* 🚀 Advanced AI Applications
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=utkarsharma12&show_icons=true&theme=tokyonight" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsharma12&layout=compact&theme=tokyonight" height="170">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=utkarsharma12&theme=tokyonight" />
+</p>
+
+---
+
+## 🎯 2026 Goals
+
+* 🚀 Master React & Full-Stack Development
+* 🤖 Build Production-Ready AI Applications
+* 🧠 Develop Advanced Agentic AI Systems
+* 🎮 Create a Complete Game Prototype with Unity
+* 🌍 Contribute to Open Source Projects
+* 📚 Strengthen Software Engineering Skills
+
+---
+
+## 🏆 Learning Roadmap
+
+```text
+Artificial Intelligence
+        │
+        ├── Machine Learning
+        ├── Generative AI
+        ├── LangChain
+        ├── Agentic AI
+        └── Multi-Agent Systems
+
+Game Development
+        │
+        ├── C#
+        ├── .NET
+        ├── Unity
+        └── AI-Powered Games
+```
+
+---
+
+## 🌐 Connect With Me
+
+📧 Email: **[utkarshsharma222555@gmail.com](mailto:utkarshsharma222555@gmail.com)**
+
+💼 LinkedIn:
+https://www.linkedin.com/in/utkarsh-sharma-500b22278
+
+🐙 GitHub:
+https://github.com/utkarsharma12
+
+🌍 Portfolio:
+**Coming Soon...**
+
+---
+
+## 💡 Favorite Quote
+
+> "Every expert was once a beginner. Every pro was once an amateur. Keep building, keep learning, and never stop improving."
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=utkarsharma12&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views"/>
+</p>
+
+<p align="center">
+  ⭐ If you like my work, consider following me and checking out my repositories!
+</p>
