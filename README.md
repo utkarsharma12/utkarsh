@@ -230,7 +230,7 @@ https://www.linkedin.com/in/utkarsh-sharma-500b22278
 https://github.com/utkarsharma12
 
 🌍 Portfolio:
-**Coming Soon...**
+https://portfoliout.netlify.app/
 
 ---
 
