@@ -3,7 +3,7 @@
 <h3 align="center">🚀 AI Enthusiast | Aspiring AI Engineer | Future Game Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Engineer+in+Progress;Full-Stack+Developer;Agentic+AI+%26+LangChain+Explorer;Future+Game+Developer;Always+Building+and+Learning+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=AI+Engineer+in+Progress;Aspiring+Game+Developer;React+Developer;Always+Learning+New+Technologies" alt="Typing SVG" />
 </p>
 
 ---
@@ -162,13 +162,28 @@ I'm a Computer Science student specializing in **Artificial Intelligence**, pass
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=utkarsharma12&show_icons=true&theme=tokyonight" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsharma12&layout=compact&theme=tokyonight" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=utkarsharma12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsharma12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=utkarsharma12&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=utkarsharma12&theme=tokyonight&hide_border=true"/>
 </p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=utkarsharma12&theme=tokyonight"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=utkarsharma12&theme=tokyonight" width="49%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=utkarsharma12&theme=tokyonight" width="49%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=utkarsharma12&theme=tokyonight" width="49%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=utkarsharma12&theme=tokyonight&utcOffset=5.5" width="49%"/>
+</p>
+
 
 ---
 
