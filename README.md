@@ -15,7 +15,7 @@ I'm a Computer Science student specializing in **Artificial Intelligence**, pass
 * 🎓 B.Tech CSE (Artificial Intelligence)
 * 🤖 Exploring **Agentic AI**, **LangChain**, and **Generative AI**
 * 🌐 Building modern web applications using **React.js**
-* 🎮 Interested in **Unity**, **C#**, and Game Development
+* 🎮 Interested in **Unity** and Game Development
 * 📚 Continuously learning new technologies and software engineering practices
 * 🚀 Goal: Become an **AI Engineer and Game Developer**
 
@@ -27,7 +27,7 @@ I'm a Computer Science student specializing in **Artificial Intelligence**, pass
 **Computer Science & Engineering (Artificial Intelligence)**
 
 🏫 Dr. APJ Abdul Kalam University
-📅 Expected Graduation: **2027**
+📅 Graduation: **2027**
 
 ---
 
